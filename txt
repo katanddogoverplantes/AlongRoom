@@ -1,0 +1,4 @@
+ python -m django startproject shop
+ https://github.com/s6ptember/django-base-guide
+ git config --global user.name "username"
+git config --global user.email "mail@ex.com"
